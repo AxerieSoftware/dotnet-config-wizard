@@ -1,6 +1,6 @@
 {
 	"id": "Meziantou.Analyzer",
-	"version": "3.0.342",
+	"version": "3.0.343",
 	"rules": [
 		{
 			"id": "MA0001",
