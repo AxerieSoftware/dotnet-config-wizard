@@ -21,16 +21,16 @@
 	"devDependencies": {
 		"@axe-core/playwright": "4.14.1",
 		"@biomejs/biome": "2.6.10",
-		"@playwright/test": "^1.65.2",
+		"@playwright/test": "^1.66.0",
 		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.5.0",
+		"@sveltejs/kit": "^3.5.2",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
-		"@types/node": "26.6.11",
-		"knip": "6.51.1",
+		"@types/node": "26.6.12",
+		"knip": "6.55.0",
 		"svelte": "^5.60.2",
-		"svelte-check": "^4.7.9",
+		"svelte-check": "^4.8.0",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.1",
+		"vite": "^8.4.2",
 		"vitest": "^5.1.2"
 	},
 	"imports": {
@@ -41,10 +41,10 @@
 		"node": ">=26"
 	},
 	"dependencies": {
-		"@fluentui/svg-icons": "1.1.347",
-		"@fontsource/cascadia-code": "5.3.0",
-		"fflate": "0.8.3",
+		"@fluentui/svg-icons": "1.1.348",
+		"@fontsource/cascadia-code": "5.3.1",
+		"fflate": "0.8.4",
 		"lz-string": "1.5.0",
-		"shiki": "4.6.0"
+		"shiki": "4.6.1"
 	}
 }
