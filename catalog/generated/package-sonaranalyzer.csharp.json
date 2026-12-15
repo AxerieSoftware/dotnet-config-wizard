@@ -1,6 +1,6 @@
 {
 	"id": "SonarAnalyzer.CSharp",
-	"version": "10.37.0.15768",
+	"version": "10.38.0.16364",
 	"rules": [
 		{
 			"id": "S100",
@@ -238,7 +238,7 @@
 		{
 			"id": "S1075",
 			"source": "SonarAnalyzer.CSharp",
-			"title": "URIs should not be hardcoded",
+			"title": "Paths to user home directories should not be hardcoded",
 			"category": "Minor Code Smell",
 			"defaultSeverity": "warning",
 			"isEnabledByDefault": true,
@@ -5241,7 +5241,8 @@
 			"tags": [
 				"C#",
 				"MainSourceScope",
-				"SonarWay"
+				"SonarWay",
+				"CompilationEnd"
 			],
 			"hasCodeFix": false,
 			"warningLevel": null,
@@ -5592,7 +5593,8 @@
 			"tags": [
 				"C#",
 				"MainSourceScope",
-				"TestSourceScope"
+				"TestSourceScope",
+				"CompilationEnd"
 			],
 			"hasCodeFix": false,
 			"warningLevel": null,
@@ -5610,7 +5612,8 @@
 			"tags": [
 				"C#",
 				"MainSourceScope",
-				"TestSourceScope"
+				"TestSourceScope",
+				"CompilationEnd"
 			],
 			"hasCodeFix": false,
 			"warningLevel": null,
@@ -6190,7 +6193,8 @@
 			"tags": [
 				"C#",
 				"MainSourceScope",
-				"TestSourceScope"
+				"TestSourceScope",
+				"CompilationEnd"
 			],
 			"hasCodeFix": false,
 			"warningLevel": null,
@@ -6448,7 +6452,8 @@
 			"tags": [
 				"C#",
 				"MainSourceScope",
-				"SonarWay"
+				"SonarWay",
+				"CompilationEnd"
 			],
 			"hasCodeFix": false,
 			"warningLevel": null,
@@ -7160,7 +7165,8 @@
 				"C#",
 				"MainSourceScope",
 				"TestSourceScope",
-				"SonarWay"
+				"SonarWay",
+				"CompilationEnd"
 			],
 			"hasCodeFix": false,
 			"warningLevel": null,
@@ -8645,6 +8651,25 @@
 			"source": "SonarAnalyzer.CSharp",
 			"title": "Lock object fields should use \"System.Threading.Lock\" type",
 			"category": "Major Code Smell",
+			"defaultSeverity": "warning",
+			"isEnabledByDefault": true,
+			"helpLink": null,
+			"description": null,
+			"tags": [
+				"C#",
+				"MainSourceScope",
+				"TestSourceScope",
+				"SonarWay"
+			],
+			"hasCodeFix": false,
+			"warningLevel": null,
+			"parameters": []
+		},
+		{
+			"id": "S9426",
+			"source": "SonarAnalyzer.CSharp",
+			"title": "Available cancellation tokens should be passed to \"await foreach\" via \"WithCancellation\"",
+			"category": "Major Bug",
 			"defaultSeverity": "warning",
 			"isEnabledByDefault": true,
 			"helpLink": null,
