@@ -1,6 +1,6 @@
 {
 	"id": "Meziantou.Analyzer",
-	"version": "3.0.343",
+	"version": "3.0.357",
 	"rules": [
 		{
 			"id": "MA0001",
@@ -3795,6 +3795,48 @@
 			"defaultSeverity": "suggestion",
 			"isEnabledByDefault": false,
 			"helpLink": "https://github.com/meziantou/Meziantou.Analyzer/blob/main/docs/Rules/MA0245.md",
+			"description": null,
+			"tags": [],
+			"hasCodeFix": false,
+			"warningLevel": null,
+			"parameters": []
+		},
+		{
+			"id": "MA0246",
+			"source": "Meziantou.Analyzer",
+			"title": "Conditional nullable attribute requires a member that returns bool",
+			"category": "Design",
+			"defaultSeverity": "warning",
+			"isEnabledByDefault": true,
+			"helpLink": "https://github.com/meziantou/Meziantou.Analyzer/blob/main/docs/Rules/MA0246.md",
+			"description": null,
+			"tags": [],
+			"hasCodeFix": false,
+			"warningLevel": null,
+			"parameters": []
+		},
+		{
+			"id": "MA0247",
+			"source": "Meziantou.Analyzer",
+			"title": "MemberNotNull attribute has no effect",
+			"category": "Design",
+			"defaultSeverity": "warning",
+			"isEnabledByDefault": true,
+			"helpLink": "https://github.com/meziantou/Meziantou.Analyzer/blob/main/docs/Rules/MA0247.md",
+			"description": null,
+			"tags": [],
+			"hasCodeFix": false,
+			"warningLevel": null,
+			"parameters": []
+		},
+		{
+			"id": "MA0248",
+			"source": "Meziantou.Analyzer",
+			"title": "DoesNotReturnIf attribute requires a bool parameter",
+			"category": "Design",
+			"defaultSeverity": "warning",
+			"isEnabledByDefault": true,
+			"helpLink": "https://github.com/meziantou/Meziantou.Analyzer/blob/main/docs/Rules/MA0248.md",
 			"description": null,
 			"tags": [],
 			"hasCodeFix": false,

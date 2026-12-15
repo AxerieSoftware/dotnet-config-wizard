@@ -1,7 +1,7 @@
 [
 	{
 		"band": "11.0.1xx",
-		"sdkVersion": "11.0.100",
+		"sdkVersion": "11.0.101",
 		"channel": "11.0",
 		"supportPhase": "active",
 		"releaseType": "sts",
@@ -10,7 +10,7 @@
 	},
 	{
 		"band": "10.0.4xx",
-		"sdkVersion": "10.0.404",
+		"sdkVersion": "10.0.405",
 		"channel": "10.0",
 		"supportPhase": "active",
 		"releaseType": "lts",
