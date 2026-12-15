@@ -67,7 +67,7 @@ jobs:
         timeout-minutes: 5
 
       - name: Fix CI with Claude
-        uses: anthropics/claude-code-action@55f40d5a5f8e26ab89392273c9ba4aa91db07a19 # v1.0.295
+        uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298
         with:
           # Set one of the two secrets.
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
