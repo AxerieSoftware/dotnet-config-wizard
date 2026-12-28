@@ -1,6 +1,6 @@
 {
 	"id": "Microsoft.EntityFrameworkCore.Analyzers",
-	"version": "11.0.0",
+	"version": "11.0.1",
 	"rules": [
 		{
 			"id": "EF1001",

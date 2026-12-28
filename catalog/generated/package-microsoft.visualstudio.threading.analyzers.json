@@ -1,6 +1,6 @@
 {
 	"id": "Microsoft.VisualStudio.Threading.Analyzers",
-	"version": "18.12.1",
+	"version": "18.13.4",
 	"rules": [
 		{
 			"id": "VSTHRD001",
